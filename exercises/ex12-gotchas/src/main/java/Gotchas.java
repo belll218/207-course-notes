@@ -59,6 +59,6 @@ public class Gotchas {
    * @return true iff a and b hold the same int value
    */
   public static boolean sameValue(Integer a, Integer b) {
-    return a.equals(b)
+    return a.equals(b);
   }
 }

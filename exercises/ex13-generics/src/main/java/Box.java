@@ -18,7 +18,7 @@ public class Box<T> {
    * @param item the value to store
    */
   public void set(T item) {
-    this.item = item
+    this.item = item;
   }
 
   /**

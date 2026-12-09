@@ -55,6 +55,13 @@ public class OrderSummary {
    * @param itemPrices the price of each item, in the same order as {@code itemNames}
    * @return the formatted summary, with lines separated by {@code \n}
    */
+
+  private static final double DISCOUNT_THRESHOLD = 200.0;
+  private static final double DISCOUNT_RATE = 0.10;
+  private static final double TAX_RATE = 0.13;
+  private static final double PREMIUM_PRICE = 100.0;
+
+
   public static String summarize(String customer, String[] itemNames, double[] itemPrices) {
     double subtotal = calculateSubtotal(itemPrices);
     int premiumCount = countPremiumItems(itemPrices);
